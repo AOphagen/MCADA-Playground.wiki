@@ -1,1 +1,1 @@
-This Wiki is used to create the _gollum_ webhook.
+This page is used to feed the _gollum_.
